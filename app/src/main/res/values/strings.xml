@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">System Locker</string>
+    <string name="accessibility_desc">System service for screen monitoring</string>
+</resources>
